@@ -39,21 +39,26 @@ The sample shows how legend entries can be generated from a data field, how dupl
 
 **Visual Studio Code**
 
-1. Clone this repository.
-2. Open the repository folder in Visual Studio Code.
-3. Open the integrated terminal.
-4. Navigate to the project directory.
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the `BlazorApp_Legends` project directory.
+
+```bash
+cd BlazorApp_Legends
+```
+4. Restore project dependencies:
 
 ```bash
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-5. Open the local application URL displayed in the terminal after the application starts.
-
-## Project Structure
-
-- `Pages/Index.razor` — Main sample page that hosts the `SfTreeMap` component and demonstrates legend customization using `TreeMapLegendSettings`.
+6. Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 

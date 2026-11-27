@@ -33,7 +33,7 @@ The sample shows how legend entries can be generated from a data field, how dupl
 1. Clone this repository.
 2. Open the repository folder in Visual Studio 2022.
 3. Restore NuGet packages.
-4. Set the Blazor WebAssembly project as the startup project if required.
+4. Set the Blazor project as the startup project if required.
 5. Build the project.
 6. Run the application using **Ctrl+F5**.
 
@@ -46,6 +46,7 @@ The sample shows how legend entries can be generated from a data field, how dupl
 ```bash
 cd BlazorApp_Legends
 ```
+
 4. Restore project dependencies:
 
 ```bash

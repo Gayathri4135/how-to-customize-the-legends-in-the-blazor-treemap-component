@@ -41,12 +41,7 @@ The sample shows how legend entries can be generated from a data field, how dupl
 
 1. Open the cloned repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the cloned repository root directory (the `BlazorApp_Legends.csproj` file is located in the repository root).
-
-```bash
-cd how-to-customize-the-legends-in-the-blazor-treemap-component
-```
-
+3. Ensure you are in the repository root directory, where the BlazorApp_Legends.csproj file is located.
 4. Restore project dependencies:
 
 ```bash
